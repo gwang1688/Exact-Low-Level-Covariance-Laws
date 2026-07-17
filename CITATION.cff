@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Exact low-level covariance laws and a level-four rank theorem for the log-signature of a planar Brownian bridge"
+authors:
+  - family-names: Wang
+    given-names: Guangyu
+    email: billgywang@gmail.com
+message: "If you use this work, please cite the paper in paper/Paper2.pdf."
+date-released: 2026-07
+license: MIT
